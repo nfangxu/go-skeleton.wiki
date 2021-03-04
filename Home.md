@@ -1,1 +1,3 @@
-Welcome to the go-skeleton wiki!
+## Core 模块使用
+
+- [otgorm](#gorm)
